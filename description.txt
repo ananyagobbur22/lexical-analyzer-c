@@ -1,0 +1,31 @@
+sample input:
+ananya@ANANYAGOBBUR:/mnt/g/LexicalAnalyzer$ gcc lexer.c main.c 
+ananya@ANANYAGOBBUR:/mnt/g/LexicalAnalyzer$ ./a.out test.c 
+
+sample output:
+Open   : test.c : Success
+Parsing : test.c : Started
+
+Identifier: include
+Operator  : <
+Identifier: stdio
+Literal   : .
+Identifier: h
+Operator  : >
+Keyword   : int
+Identifier: main
+Operator  : (
+Operator  : )
+Operator  : {
+Identifier: printf
+Operator  : (
+Literal   : "Hello World\n"
+Operator  : )
+Operator  : ;
+Keyword   : return
+Literal   : 0
+Operator  : ;
+Operator  : }
+
+Parsing : test.c : Done
+
